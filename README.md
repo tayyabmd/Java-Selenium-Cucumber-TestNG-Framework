@@ -17,3 +17,4 @@ mvn test           # report at target/extent-report/index.html
 
 ## Stack
 Java 17 · Maven · Selenium 4 · Cucumber 7 · TestNG · POM · WebDriverManager · ExtentReports · GitHub Actions CI.
+<img width="1157" height="479" alt="image" src="https://github.com/user-attachments/assets/7aacfd2c-b6e8-4ff6-a6c4-607a40869505" />
